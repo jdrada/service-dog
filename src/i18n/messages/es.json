@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "dogs": "Nuestros Perros",
+    "services": "Servicios",
+    "apply": "Aplicar",
+    "training": "Programa de Entrenamiento",
+    "faq": "Preguntas Frecuentes",
+    "donate": "Donar",
+    "volunteer": "Voluntariado",
+    "contact": "Contacto",
+    "blog": "Blog"
+  },
+  "home": {
+    "title": "Civitas Service Dogs",
+    "subtitle": "Perros de Servicio para Honduras",
+    "hero": "Transformando vidas a través del vínculo entre humanos y perros de servicio",
+    "cta": "Solicitar un Perro de Servicio",
+    "ctaDonate": "Apoya Nuestra Misión"
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "mission": "Nuestra Misión",
+    "missionText": "Proveer perros de servicio profesionalmente entrenados a personas con discapacidades en Honduras, mejorando su independencia y calidad de vida.",
+    "vision": "Nuestra Visión",
+    "visionText": "Una Honduras donde cada persona con discapacidad que necesite un perro de servicio tenga acceso a uno.",
+    "team": "Nuestro Equipo"
+  },
+  "dogs": {
+    "title": "Nuestros Perros",
+    "inTraining": "Perros en Entrenamiento",
+    "graduated": "Perros Graduados",
+    "available": "Perros Disponibles"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Tipos de perros de servicio que entrenamos",
+    "mobility": "Asistencia de Movilidad",
+    "mobilityDesc": "Perros entrenados para asistir a personas con discapacidades físicas, ayudando con el equilibrio, recoger objetos y abrir puertas.",
+    "psychiatric": "Servicio Psiquiátrico",
+    "psychiatricDesc": "Perros entrenados para asistir a personas con condiciones de salud mental como TEPT, ansiedad y depresión.",
+    "autism": "Apoyo para Autismo",
+    "autismDesc": "Perros entrenados para proporcionar seguridad, compañía y apoyo calmante para personas en el espectro autista.",
+    "medical": "Alerta Médica",
+    "medicalDesc": "Perros entrenados para detectar y alertar sobre condiciones médicas como convulsiones, diabetes y alergias."
+  },
+  "apply": {
+    "title": "Solicitar un Perro de Servicio",
+    "subtitle": "Comienza tu camino hacia mayor independencia",
+    "eligibility": "Requisitos de Elegibilidad",
+    "form": "Formulario de Solicitud",
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "phone": "Número de Teléfono",
+    "message": "Cuéntanos sobre tus necesidades",
+    "submit": "Enviar Solicitud"
+  },
+  "training": {
+    "title": "Programa de Entrenamiento",
+    "subtitle": "Nuestro proceso de entrenamiento integral",
+    "phase1": "Selección de Cachorros",
+    "phase1Desc": "Seleccionamos cuidadosamente cachorros con el temperamento y salud adecuados para el trabajo de servicio.",
+    "phase2": "Entrenamiento Base",
+    "phase2Desc": "Obediencia básica, socialización y habilidades de acceso público durante 6 meses.",
+    "phase3": "Entrenamiento Avanzado",
+    "phase3Desc": "Entrenamiento especializado en tareas adaptadas a las necesidades específicas del receptor.",
+    "phase4": "Entrenamiento en Equipo",
+    "phase4Desc": "El receptor y el perro entrenan juntos para convertirse en un equipo de trabajo cohesivo."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "q1": "¿Cuánto cuesta un perro de servicio?",
+    "a1": "Proporcionamos perros de servicio sin costo para los receptores calificados. Nuestro programa se financia a través de donaciones y recaudación de fondos.",
+    "q2": "¿Cuánto dura el proceso de entrenamiento?",
+    "a2": "El proceso completo de entrenamiento toma aproximadamente 18-24 meses desde la selección del cachorro hasta la graduación.",
+    "q3": "¿Qué razas utilizan?",
+    "a3": "Trabajamos principalmente con Labrador Retrievers, Golden Retrievers y Poodles Estándar, seleccionados por su temperamento y capacidad de entrenamiento.",
+    "q4": "¿Quién califica para un perro de servicio?",
+    "a4": "Personas con una discapacidad documentada que puedan demostrar la necesidad de un perro de servicio y la capacidad de cuidar uno.",
+    "q5": "¿Puedo elegir mi perro de servicio?",
+    "a5": "Nuestros entrenadores emparejan perros con receptores basándose en estilo de vida, necesidades y compatibilidad para asegurar la mejor asociación posible."
+  },
+  "donate": {
+    "title": "Apoya Nuestra Misión",
+    "subtitle": "Tu generosidad cambia vidas",
+    "oneTime": "Donación Única",
+    "monthly": "Donación Mensual",
+    "sponsor": "Patrocinar un Perro",
+    "sponsorDesc": "Cubre los costos de entrenamiento de un futuro perro de servicio.",
+    "cta": "Donar Ahora"
+  },
+  "volunteer": {
+    "title": "Voluntariado",
+    "subtitle": "Haz la diferencia en tu comunidad",
+    "foster": "Hogar Temporal para Cachorros",
+    "fosterDesc": "Proporciona un hogar amoroso para un cachorro en entrenamiento durante su primer año.",
+    "raiser": "Criador de Cachorros",
+    "raiserDesc": "Ayuda a socializar y entrenar cachorros con la guía de nuestros entrenadores profesionales.",
+    "events": "Voluntario en Eventos",
+    "eventsDesc": "Ayuda en eventos de recaudación de fondos, campañas de concientización y alcance comunitario.",
+    "apply": "Aplicar como Voluntario"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Nos encantaría saber de ti",
+    "name": "Tu Nombre",
+    "email": "Correo Electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "location": "Ubicación",
+    "phone": "Teléfono",
+    "emailLabel": "Correo"
+  },
+  "blog": {
+    "title": "Noticias e Historias",
+    "subtitle": "Actualizaciones de Civitas Service Dogs",
+    "readMore": "Leer Más",
+    "noPostsYet": "Publicaciones próximamente. ¡Mantente atento!"
+  }
+}

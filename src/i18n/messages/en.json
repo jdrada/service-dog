@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "dogs": "Our Dogs",
+    "services": "Services",
+    "apply": "Apply",
+    "training": "Training Program",
+    "faq": "FAQ",
+    "donate": "Donate",
+    "volunteer": "Volunteer",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "home": {
+    "title": "Civitas Service Dogs",
+    "subtitle": "Service Dogs for Honduras",
+    "hero": "Transforming lives through the bond between humans and service dogs",
+    "cta": "Apply for a Service Dog",
+    "ctaDonate": "Support Our Mission"
+  },
+  "about": {
+    "title": "About Us",
+    "mission": "Our Mission",
+    "missionText": "To provide professionally trained service dogs to individuals with disabilities in Honduras, enhancing their independence and quality of life.",
+    "vision": "Our Vision",
+    "visionText": "A Honduras where every person with a disability who needs a service dog has access to one.",
+    "team": "Our Team"
+  },
+  "dogs": {
+    "title": "Our Dogs",
+    "inTraining": "Dogs in Training",
+    "graduated": "Graduated Dogs",
+    "available": "Available Dogs"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Types of service dogs we train",
+    "mobility": "Mobility Assistance",
+    "mobilityDesc": "Dogs trained to assist individuals with physical disabilities, helping with balance, retrieving items, and opening doors.",
+    "psychiatric": "Psychiatric Service",
+    "psychiatricDesc": "Dogs trained to assist individuals with mental health conditions such as PTSD, anxiety, and depression.",
+    "autism": "Autism Support",
+    "autismDesc": "Dogs trained to provide safety, companionship, and calming support for individuals on the autism spectrum.",
+    "medical": "Medical Alert",
+    "medicalDesc": "Dogs trained to detect and alert to medical conditions such as seizures, diabetes, and allergies."
+  },
+  "apply": {
+    "title": "Apply for a Service Dog",
+    "subtitle": "Begin your journey to greater independence",
+    "eligibility": "Eligibility Requirements",
+    "form": "Application Form",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Tell us about your needs",
+    "submit": "Submit Application"
+  },
+  "training": {
+    "title": "Training Program",
+    "subtitle": "Our comprehensive training process",
+    "phase1": "Puppy Selection",
+    "phase1Desc": "We carefully select puppies with the right temperament and health for service work.",
+    "phase2": "Foundation Training",
+    "phase2Desc": "Basic obedience, socialization, and public access skills over 6 months.",
+    "phase3": "Advanced Training",
+    "phase3Desc": "Specialized task training matched to the recipient's specific needs.",
+    "phase4": "Team Training",
+    "phase4Desc": "The recipient and dog train together to become a cohesive working team."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "How much does a service dog cost?",
+    "a1": "We provide service dogs at no cost to qualified recipients. Our program is funded through donations and fundraising.",
+    "q2": "How long is the training process?",
+    "a2": "The full training process takes approximately 18-24 months from puppy selection to graduation.",
+    "q3": "What breeds do you use?",
+    "a3": "We primarily work with Labrador Retrievers, Golden Retrievers, and Standard Poodles, selected for their temperament and trainability.",
+    "q4": "Who qualifies for a service dog?",
+    "a4": "Individuals with a documented disability who can demonstrate the need for a service dog and the ability to care for one.",
+    "q5": "Can I choose my service dog?",
+    "a5": "Our trainers match dogs to recipients based on lifestyle, needs, and compatibility to ensure the best possible partnership."
+  },
+  "donate": {
+    "title": "Support Our Mission",
+    "subtitle": "Your generosity changes lives",
+    "oneTime": "One-Time Donation",
+    "monthly": "Monthly Giving",
+    "sponsor": "Sponsor a Dog",
+    "sponsorDesc": "Cover the training costs for a future service dog.",
+    "cta": "Donate Now"
+  },
+  "volunteer": {
+    "title": "Volunteer With Us",
+    "subtitle": "Make a difference in your community",
+    "foster": "Puppy Foster",
+    "fosterDesc": "Provide a loving home for a puppy in training during their first year.",
+    "raiser": "Puppy Raiser",
+    "raiserDesc": "Help socialize and train puppies with guidance from our professional trainers.",
+    "events": "Event Volunteer",
+    "eventsDesc": "Help at fundraising events, awareness campaigns, and community outreach.",
+    "apply": "Apply to Volunteer"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "name": "Your Name",
+    "email": "Email Address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "location": "Location",
+    "phone": "Phone",
+    "emailLabel": "Email"
+  },
+  "blog": {
+    "title": "News & Stories",
+    "subtitle": "Updates from Civitas Service Dogs",
+    "readMore": "Read More",
+    "noPostsYet": "Posts coming soon. Stay tuned!"
+  }
+}
